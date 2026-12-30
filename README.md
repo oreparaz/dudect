@@ -157,7 +157,7 @@ Questions
    at [the source](src/fixture.c).
 
 **Is this a timing attack?**
-   No. This is [leakage detection](http://saluc.engr.uconn.edu/refs/sidechannel/coron04statistics.pdf).
+   No. This is [leakage detection](https://web.archive.org/web/20100714225340/http://saluc.engr.uconn.edu/refs/sidechannel/coron04statistics.pdf).
    Presence of leakage is necessary, but not sufficient for an
    attack to work.
 
